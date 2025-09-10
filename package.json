@@ -1,0 +1,17 @@
+{
+  "name": "paises-node",
+  "version": "1.0.0",
+  "description": "REST Countries API consumer with Clean Architecture",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "keywords": ["paises", "clean-architecture", "solid", "nodejs"],
+  "author": "Andrés Vera",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
